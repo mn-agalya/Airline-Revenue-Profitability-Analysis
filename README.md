@@ -134,6 +134,7 @@ The project contains five interactive Power BI dashboards.
 1️⃣ Executive Overview
 
 Provides a high-level summary of airline financial performance.
+![Executive Overview](Executive-Overview.jpeg)
 
 KPIs:
 - Total Revenue
@@ -152,6 +153,7 @@ Business Insights:Provides an overall view of financial performance and highligh
 2️⃣ Revenue Analysis
 
 Focuses on revenue generation and revenue distribution.
+![Revenue Analysis](Revenue-Analysis.jpeg)
 
 KPIs:
 - Ticket Revenue
@@ -168,6 +170,7 @@ Business Insights: Helps identify high-performing routes, aircraft revenue contr
 3️⃣ Profitability & Performance Analysis
 
 Evaluates flight-level and route-level profitability.
+![Profitability Analysis](Profitability-Analysis.jpeg)
 
 KPIs:
 - Average Profit per Flight
@@ -182,6 +185,7 @@ Visualizations:
 Business Insights: Helps understand profit and loss patterns, route profitability, and the relationship between flight duration and profit.
 
 4️⃣ Flight & Passenger Performance Analysis
+![Flight & Passenger Analysis](Flight-Passenger-Analysis.jpeg)
 
 Analyzes airline operations and passenger utilization.
 
@@ -201,6 +205,7 @@ Business Insights: Helps understand passenger demand, aircraft utilization, and 
 5️⃣ Operating Cost & Expense Analysis
 
 Examines airline operating expenses and cost patterns.
+![Operating Cost Analysis](Cost-Analysis.jpeg)
 
 KPIs:
 - Fuel Cost
@@ -215,30 +220,6 @@ Visualizations:
 - Monthly Cost Trend
 
 Business Insights: Helps identify major expense categories, aircraft-wise cost differences, and monthly cost patterns.
-
----
-
-🖼️ 8. Dashboard Preview
-
-📊 Executive Overview
-
-![Executive Overview](Executive-Overview.jpeg)
-
-💰 Revenue Analysis
-
-![Revenue Analysis](Revenue-Analysis.jpeg)
-
-📈 Profitability & Performance Analysis
-
-![Profitability Analysis](Profitability-Analysis.jpeg)
-
-✈️ Flight & Passenger Performance Analysis
-
-![Flight & Passenger Analysis](Flight-Passenger-Analysis.jpeg)
-
-⛽ Operating Cost & Expense Analysis
-
-![Operating Cost Analysis](Cost-Analysis.jpeg)
 
 ---
 
