@@ -109,7 +109,8 @@ This project addresses these questions through data analysis and interactive Pow
 
 📊 7. Dashboard Details
 1️⃣ Executive Overview
-
+### 1️⃣ Executive Overview
+![Executive Overview](Executive-Overview.jpeg)
 Provides a high-level summary of airline financial performance.
 
 KPIs:
@@ -128,7 +129,8 @@ Business Insights:
 Provides an overall view of financial performance and highlights important revenue and profit contributors.
 
 2️⃣ Revenue Analysis
-
+### 2️⃣ Revenue Analysis
+![Revenue Analysis](Revenue-Analysis.jpeg)
 Focuses on revenue generation and revenue distribution.
 
 KPIs:
@@ -145,7 +147,9 @@ Business Insights:
 Helps identify high-performing routes, aircraft revenue contribution, and additional revenue sources.
 
 3️⃣ Profitability & Performance Analysis
+### 3️⃣ Profitability & Performance Analysis
 
+![Profitability Analysis](Profitability-Analysis.jpeg)
 Evaluates flight-level and route-level profitability.
 
 KPIs:
@@ -162,7 +166,9 @@ Business Insights:
 Helps understand profit and loss patterns, route profitability, and the relationship between flight duration and profit.
 
 4️⃣ Flight & Passenger Performance Analysis
+### 4️⃣ Flight & Passenger Performance Analysis
 
+![Flight & Passenger Analysis](Flight-Passenger-Analysis.jpeg)
 Analyzes airline operations and passenger utilization.
 
 KPIs:
@@ -180,7 +186,9 @@ Business Insights:
 Helps understand passenger demand, aircraft utilization, and route-wise passenger performance.
 
 5️⃣ Operating Cost & Expense Analysis
+### 5️⃣ Operating Cost & Expense Analysis
 
+![Cost Analysis](Cost-Analysis.jpeg)
 Examines airline operating expenses and cost patterns.
 
 KPIs:
