@@ -331,13 +331,12 @@ It demonstrates practical analytical skills and the ability to transform raw bus
 
 👩‍💻 Project Information
 
-| Attribute | Details |
-| Project | Airline Revenue & Profitability Analytics |
-| Domain | Aviation / Data Analytics / Business Intelligence |
-| Tools | Excel, Power Query, MySQL, Power BI, DAX |
-| Dashboard Pages | 5 |
-| Dataset Size | 7,184 Records |
-| Project Type | End-to-End Data Analytics Project |
+- Project: Airline Revenue & Profitability Analytics
+- Domain:Aviation / Data Analytics / Business Intelligence
+- Tools:Excel, Power Query, MySQL, Power BI, DAX
+- Dashboard Pages: 5
+- Dataset Size: 7,184 Records
+- Project Type: End-to-End Data Analytics Project
 
 ---
 
